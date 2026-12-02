@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.env
+
+db/diagnostics.db
+
+.venv/
+venv/
+
+.idea/
+.vscode/
+
+*.log

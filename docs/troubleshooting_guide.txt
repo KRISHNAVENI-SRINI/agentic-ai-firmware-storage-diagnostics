@@ -1,0 +1,11 @@
+Media Error Detected:
+Possible SSD media degradation.
+Recommended action: Replace disk and backup data.
+
+SMART Threshold Exceeded:
+Disk health has crossed safe limits.
+Recommended action: Run diagnostics and schedule replacement.
+
+Temperature Threshold Exceeded:
+Device is operating above safe temperature.
+Recommended action: Check cooling and airflow.

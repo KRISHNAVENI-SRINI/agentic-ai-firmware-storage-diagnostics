@@ -1,0 +1,4 @@
+timestamp,device,error,severity
+2026-11-10,SSD1,Media Error,HIGH
+2026-11-10,SSD2,SMART Threshold Exceeded,MEDIUM
+2026-11-10,SSD3,Temperature Threshold Exceeded,LOW
