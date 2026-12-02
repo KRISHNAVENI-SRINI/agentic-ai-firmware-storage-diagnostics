@@ -1,0 +1,9 @@
+2026-11-10 10:00:01 INFO Controller Started
+
+2026-11-10 10:25:33 WARN Temperature Threshold Exceeded
+
+2026-11-10 10:26:01 ERROR Read Retry Failed
+
+2026-11-10 10:26:22 ERROR Media Error Detected
+
+2026-11-10 10:27:11 ERROR SMART Threshold Exceeded
